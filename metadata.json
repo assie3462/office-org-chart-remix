@@ -1,0 +1,8 @@
+{
+  "name": "Office Org Chart",
+  "description": "An app that helps you understand the ASSIE OFFICE organization chart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
